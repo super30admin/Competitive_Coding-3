@@ -13,6 +13,9 @@ Example 2:
 
 Input: numRows = 1
 Output: [[1]]
+
+Time Complexity: O(n^2)
+Space Complexity: O(n^2)
 """
 
 class Solution:
